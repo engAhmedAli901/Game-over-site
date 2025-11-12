@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home</title>
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body data-bs-spy="scroll" data-bs-target="#mainNav">
+    <main>
+      <!-- games section start -->
+      <section id="games">
+        <header>
+          <img src="./images/bg.png" class="w-100" alt="bg" />
+        </header>
+        <!-- navbar -->
+        <nav
+          id="mainNav"
+          class="navbar navbar-expand-lg bg-body-tertiary w-75 mx-auto rounded-4"
+        >
+          <div class="container-fluid">
+            <img
+              src="./images/logo.png"
+              style="width: 40px; margin-right: 5px"
+              alt="logo"
+            />
+            <a class="navbar-brand text-uppercase text-white me-auto" href="#"
+              >Game Reviews</a
+            >
+            <button
+              class="navbar-toggler"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#navbarNav"
+              aria-controls="navbarNav"
+              aria-expanded="false"
+              aria-label="Toggle navigation"
+            >
+              <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+              <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                  <a
+                    class="nav-link active text-uppercase text-white"
+                    aria-current="page"
+                    href="#"
+                    id="mmorpgbtn"
+                    >mmorpg</a
+                  >
+                </li>
+                <li class="nav-item">
+                  <a
+                    class="nav-link text-uppercase text-white"
+                    href="#"
+                    id="shooterbtn"
+                    >shooter</a
+                  >
+                </li>
+                <li class="nav-item">
+                  <a
+                    class="nav-link text-uppercase text-white"
+                    href="#"
+                    id="sailingbtn"
+                    >sailing</a
+                  >
+                </li>
+                <li class="nav-item">
+                  <a
+                    class="nav-link text-uppercase text-white"
+                    href="#"
+                    id="permadeathbtn"
+                    >permadeath</a
+                  >
+                </li>
+                <li class="nav-item">
+                  <a
+                    class="nav-link text-uppercase text-white"
+                    href="#"
+                    id="superherobtn"
+                    >superhero</a
+                  >
+                </li>
+                <li class="nav-item">
+                  <a
+                    class="nav-link text-uppercase text-white"
+                    href="#"
+                    id="pixelbtn"
+                    >pixel</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+        </nav>
+        <!-- navbar end -->
+        <div class="container">
+          <div class="row h-100" id="rowdata">
+            <span class="loader"></span>
+          </div>
+        </div>
+      </section>
+      <!-- games section end -->
+
+      <!-- details section start -->
+      <section
+        class="py-3 d-none"
+        id="details"
+        style="background-color: #27282b; height: 100vh"
+      >
+      <span class="loader"></span>
+      </section>
+      <!-- details section end -->
+    </main>
+
+    <script src="./js/all.min.js"></script>
+    <script src="./js/bootstrap.min.js"></script>
+    <script type="module" src="./js/UI.js"></script>    
+    <script type="module" src="./js/games.js"></script>
+    <script type="module" src="./js/details.js"></script>
+    <script type="module" src="./js/index.js"></script>
+  </body>
+</html>
